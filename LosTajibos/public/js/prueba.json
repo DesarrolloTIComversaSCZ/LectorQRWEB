@@ -1,0 +1,290 @@
+{
+	"info": {
+		"_postman_id": "2c80b0b3-f7c5-43d8-aef9-d1059a7f166a",
+		"name": "APPQR JSON",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "28780020"
+	},
+	"item": [
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"CompanyDB\": \"TAJIBOS_QAS7\",\r\n  \"UserName\": \"manager\",\r\n  \"Password\": \"Addprod$24\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://20.85.79.25:50000/b1s/v1/Login",
+					"protocol": "https",
+					"host": [
+						"20",
+						"85",
+						"79",
+						"25"
+					],
+					"port": "50000",
+					"path": [
+						"b1s",
+						"v1",
+						"Login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "JournalVoucher(FacturaAsientoContable)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "141794d2-dcb3-11ef-8000-000d3a7ac65d",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"JournalVoucher\": {\r\n        \"JournalEntry\": {\r\n            \"ReferenceDate\": \"2025-02-02\",  \r\n            \"Memo\": \"Asiento preliminar de ejemplo\",\r\n            \"JournalEntryLines\": [\r\n                    {\r\n                        \"AccountCode\": \"_SYS00000000225\",\r\n                        \"Credit\": 0,\r\n                        \"Debit\": 111.78,\r\n                        \"U_CARDNAME\": \"JOSEKA\",\r\n                        \"U_FECHAFAC\": \"2024-11-26\",\r\n                        \"U_NUM_FACT\": 0,\r\n                        \"U_NUMORDEN\": 0,\r\n                        \"U_NUMPOL\": \"N/A\",\r\n                        \"U_EXENTO\": 0,\r\n                        \"U_ICE\": 0,\r\n                        \"U_IMPORTE\": 100,\r\n                        \"U_TIPODOC\": 1,\r\n                        \"U_DESCTOBR\": 0,\r\n                        \"U_BOLBSP\": 17,\r\n                        \"U_CODFORPI\": \"N/A\",\r\n                        \"U_NROTRAM\": \"N/A\",\r\n                        \"U_TASACERO\": 0,\r\n                        \"U_ESTADOFC\": \"V\",\r\n                        \"U_NumDoc\": 177,\r\n                        \"U_NIT\": \"7679856013\",\r\n                        \"U_IEHD\": 0,\r\n                        \"U_IPJ\": 0,\r\n                        \"U_TASAS\": 0,\r\n                        \"U_OP_EXENTO\": 0,\r\n                        \"U_B_cuf\": \"20D7A21666DFFFDA 1B80279C2B4D2CE2 F867E8670A2999EBD 334378E74\"\r\n                    },\r\n                    {\r\n                        \"AccountCode\": \"_SYS00000000360\",\r\n                        \"Credit\": 0,\r\n                        \"Debit\": 11.19,\r\n                        \"U_CARDNAME\": \"JOSEKA\",\r\n                        \"U_FECHAFAC\": \"2024-11-26\",\r\n                        \"U_NUM_FACT\": 0,\r\n                        \"U_NUMORDEN\": 0,\r\n                        \"U_NUMPOL\": \"N/A\",\r\n                        \"U_EXENTO\": 0,\r\n                        \"U_ICE\": 0,\r\n                        \"U_IMPORTE\": 100,\r\n                        \"U_TIPODOC\": 1,\r\n                        \"U_DESCTOBR\": 0,\r\n                        \"U_BOLBSP\": 17,\r\n                        \"U_CODFORPI\": \"N/A\",\r\n                        \"U_NROTRAM\": \"N/A\",\r\n                        \"U_TASACERO\": 0,\r\n                        \"U_ESTADOFC\": \"V\",\r\n                        \"U_NumDoc\": 177,\r\n                        \"U_NIT\": \"7679856013\",\r\n                        \"U_IEHD\": 0,\r\n                        \"U_IPJ\": 0,\r\n                        \"U_TASAS\": 0,\r\n                        \"U_OP_EXENTO\": 0,\r\n                        \"U_B_cuf\": \"20D7A21666DFFFDA 1B80279C2B4D2CE2 F867E8670A2999EBD 334378E74\"\r\n                    },\r\n                    {\r\n                        \"AccountCode\": \"_SYS00000000537\",\r\n                        \"Credit\": 122.97,\r\n                        \"Debit\": 0,\r\n                        \"U_CARDNAME\": \"JOSEKA\",\r\n                        \"U_FECHAFAC\": \"2024-11-26\",\r\n                        \"U_NUM_FACT\": 0,\r\n                        \"U_NUMORDEN\": 0,\r\n                        \"U_NUMPOL\": \"N/A\",\r\n                        \"U_EXENTO\": 0,\r\n                        \"U_ICE\": 0,\r\n                        \"U_IMPORTE\": 100,\r\n                        \"U_TIPODOC\": 1,\r\n                        \"U_DESCTOBR\": 0,\r\n                        \"U_BOLBSP\": 17,\r\n                        \"U_CODFORPI\": \"N/A\",\r\n                        \"U_NROTRAM\": \"N/A\",\r\n                        \"U_TASACERO\": 0,\r\n                        \"U_ESTADOFC\": \"V\",\r\n                        \"U_NumDoc\": 177,\r\n                        \"U_NIT\": \"7679856013\",\r\n                        \"U_IEHD\": 0,\r\n                        \"U_IPJ\": 0,\r\n                        \"U_TASAS\": 0,\r\n                        \"U_OP_EXENTO\": 0,\r\n                        \"U_B_cuf\": \"20D7A21666DFFFDA 1B80279C2B4D2CE2 F867E8670A2999EBD 334378E74\"\r\n                    }\r\n                ]\r\n        }\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://20.85.79.25:50000/b1s/v1/JournalVouchersService_Add",
+					"protocol": "https",
+					"host": [
+						"20",
+						"85",
+						"79",
+						"25"
+					],
+					"port": "50000",
+					"path": [
+						"b1s",
+						"v1",
+						"JournalVouchersService_Add"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BusinessPartner(SocioNegocio)",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "141794d2-dcb3-11ef-8000-000d3a7ac65d",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://20.85.79.25:50000/b1s/v1/BusinessPartners?$filter=FederalTaxID eq '8964012019'&$select=CardCode",
+					"protocol": "https",
+					"host": [
+						"20",
+						"85",
+						"79",
+						"25"
+					],
+					"port": "50000",
+					"path": [
+						"b1s",
+						"v1",
+						"BusinessPartners"
+					],
+					"query": [
+						{
+							"key": "$filter",
+							"value": "FederalTaxID eq '8964012019'"
+						},
+						{
+							"key": "$select",
+							"value": "CardCode"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Draft(EM)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "b95d0bb4-ddf5-11ef-8000-000d3a7ac65d",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"DocType\": \"dDocument_Items\",\r\n    \"DocObjectCode\": 20,\r\n    \"CardCode\": \"PL00389\",\r\n    \"NumAtCard-NroFactura\": \"44001\",\r\n    \"DocDate-FechaEmision\": \"2025-02-02\",\r\n    \"Series-PorDefecto\": 431,\r\n    \"U_TIPODOC-Quemado\": 1,\r\n    \"U_NIT\" : 1028739027,\r\n    \"U_RAZSOC\": \"Matadero Frigorifico Santa Cruz S.A.\",\r\n    \"U_NROAUTOR-CUF\": \"4663A15740BD29EA6A6AE14E2A6CEB83001BDF2C4472F5FA86CF51F76\",\r\n    \"DocumentLines\": [\r\n        {\r\n            \"ItemCode\": \"10111057\",\r\n            \"Quantity\": 2.0,\r\n            \"PriceAfterVAT-PRICE\": 150.00,\r\n            \"VatGroup-QUEMADO\": \"IVA\",\r\n            \"WarehouseCode-QUEMADO\": \"01\",\r\n            \"U_UNEGOCIO\": null,\r\n            \"U_CC\": null,\r\n            \"U_SEG\": null\r\n        }\r\n    ]\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://20.85.79.25:50000/b1s/v1/Drafts",
+					"protocol": "https",
+					"host": [
+						"20",
+						"85",
+						"79",
+						"25"
+					],
+					"port": "50000",
+					"path": [
+						"b1s",
+						"v1",
+						"Drafts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Draft(FacturaProveedor)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "b95d0bb4-ddf5-11ef-8000-000d3a7ac65d",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"DocType-QUEMADO\": \"dDocument_Service\",\r\n    \"DocObjectCode-QUEMADO\": 18,\r\n    \"CardCode-SOCIONEGOCIOAPI\": \"PL00364\",\r\n    \"NumAtCard-NroFactura\": \"9592873549\",\r\n    \"DocDate-FECHA DE FACTURA\": \"2025-02-02\",\r\n    \"Series-QUEMADA\": 431,\r\n    \"U_TIPODOC-QUEMADO\": 1,\r\n    \"U_NIT\" : 154422029,\r\n    \"U_RAZSOC\": \"Boliviana de Aviacion\",\r\n    \"U_NROAUTOR-CUF\": \"A90E453DE837B1F278941570DAC4AE359C385BE2426F9E3786161F74\",\r\n    \"DocumentLines\": [\r\n        {\r\n            \"AccountCode-QUEMADO\": \"_SYS00000000204\",\r\n            \"ItemDescription\": \"TT Boleto 9592873549 D.Garcia SC-LP-SC\",\r\n            \"GrossPrice-PRICE\": 1283.0,\r\n            \"VatGroup-QUEMADO\": \"IVA\",\r\n            \"CostingCode-QUEMADO\": \"08\",\r\n            \"CostingCode2-QUEMADO\": \"08.02\",\r\n            \"CostingCode3-QUEMADO\": \"08.02.01\"\r\n        }\r\n    ]\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://20.85.79.25:50000/b1s/v1/Drafts",
+					"protocol": "https",
+					"host": [
+						"20",
+						"85",
+						"79",
+						"25"
+					],
+					"port": "50000",
+					"path": [
+						"b1s",
+						"v1",
+						"Drafts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Item",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://20.85.79.25:50000/b1s/v1/Items('601061')",
+					"protocol": "https",
+					"host": [
+						"20",
+						"85",
+						"79",
+						"25"
+					],
+					"port": "50000",
+					"path": [
+						"b1s",
+						"v1",
+						"Items('601061')"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "79a6f24e-e1cb-11ef-8000-000d3a7ac65d",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://20.85.79.25:50000/b1s/v1/PurchaseInvoices(107827)",
+					"protocol": "https",
+					"host": [
+						"20",
+						"85",
+						"79",
+						"25"
+					],
+					"port": "50000",
+					"path": [
+						"b1s",
+						"v1",
+						"PurchaseInvoices(107827)"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "https://localhost:50000/b1s/v2/InventoryPostings",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:50000/b1s/v2/InventoryPostings",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "50000",
+					"path": [
+						"b1s",
+						"v2",
+						"InventoryPostings"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

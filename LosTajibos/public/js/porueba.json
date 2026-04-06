@@ -1,0 +1,22 @@
+
+    {
+        "type": "NON_ROUTE",
+        "path": "",
+        "title": "Dashboards",
+        "Icon": "DashboardsIcon",
+        "childs": [
+            {
+                "path": "/home",
+                "type": "ROUTE",
+                "title": "Home",
+                "Icon": "HomeIcon",
+                "permissions": {
+                    "create": false,
+                    "read":false,
+                    "update": false,
+                    "delete": false,
+                    "access": true
+                }
+            }
+        ], "permissions": null
+    }
